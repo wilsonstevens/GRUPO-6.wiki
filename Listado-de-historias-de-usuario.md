@@ -1,5 +1,3 @@
-# Historias de Arquitectura
-
 |ID:   |Historia:  |Detalla: |Revisó:       |
 |------|-----------|---------|--------------|
 |HU 001|Como usuario comercial Cuando consulto la disponibilidad de un producto Dado que debo informar al cliente en tiempo real el stock existente Yo quiero obtener la disponibilidad de inventario Para dar respuestas confiables y no perder la venta Esto debe suceder en máximo 2 segundos | Julian Daza ||
