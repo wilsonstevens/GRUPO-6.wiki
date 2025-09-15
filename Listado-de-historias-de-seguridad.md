@@ -8,7 +8,7 @@
 |HU 006|| Wilson Cardenas||
 |HU 007|| Wilson Cardenas||
 |HU 008|| Wilson Cardenas||
-|HU 009|| Juan Castañeda||
-|HU 010|| Juan Castañeda||
-|HU 011|| Juan Castañeda||
-|HU 012||Juan Castañeda||
+|HU 009|COMO cliente institucional CUANDO ingreso a la plataforma para consultar mis pedidos DADO QUE el sistema opera normalmente QUIERO autenticarme mediante doble factor y sesiones con tokens expiran rápido PARA prevenir la suplantación de identidad y accesos no autorizados ESTO DEBE SUCEDER en cada inicio de sesión y renovarse en cada sesión activa​| Juan Castañeda||
+|HU 010|COMO cliente institucional CUANDO consulto el estado de mi pedido en la plataforma DADO QUE el sistema opera normalmente QUIERO que toda comunicación esté cifrada y firmada con un hash de integridad PARA prevenir la modificación o manipulación de datos en tránsito ESTO DEBE SUCEDER en el 100% de las solicitudes y respuestas de la API​| Juan Castañeda||
+|HU 011|COMO cliente institucional  CUANDO realice una modificación de un producto DADO QUE el sistema opera normalmente QUIERO que se registre en un log inmutable y firmado digitalmente cada acceso realizado con fecha, hora e IP PARA prevenir intentos de repudio y garantizar trazabilidad auditable ESTO DEBE SUCEDER en el 100% de las consultas sin excepción.| Juan Castañeda||
+|HU 012|COMO desarrollador de backend CUANDO un cliente intenta acceder a funciones administrativas por medio de llamadas directas a la API DADO QUE el frontend puede ocultar botones, pero no controla permisos a nivel de servidor QUIERO validar roles y permisos en la capa de negocio de cada endpoint crítico PARA prevenir elevación de privilegios y accesos indebidos a operaciones restringidas ESTO DEBE SUCEDER en cada invocación de las APIs protegidas.​|Juan Castañeda||
